@@ -1,1 +1,13 @@
-Welcome to the SessionShare wiki!
+Welcome to the SessionShare's Privacy Policy!
+
+
+SessionShare (SS) does not collect any data of any kind.
+
+* SS has no server.
+* SS doesn't embed any analytic or telemetry hooks in its code and SS does not run any remote code.
+* SS doesn't accept donations or any other form of financing.
+* The cookies synced are encrypted and pushed only to the user's Github.
+* To keep your cookies safe, please don't disclose your configuration, especially your password. This will cause your cookies to be completely exposed to others. 
+* This extension guarantees that only the Gist scope of the GitHub Access Token will be used. To prevent potential security issues, please only check Gist scope when generating token.
+
+
